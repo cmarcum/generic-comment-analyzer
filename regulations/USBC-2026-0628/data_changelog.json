@@ -1,6 +1,10 @@
 {
-  "last_total": 148536,
+  "last_total": 148549,
   "entries": [
+    {
+      "date": "2026-12-08",
+      "note": "Updated to 148,549 comments (+13 new)."
+    },
     {
       "date": "2026-11-18",
       "note": "Updated to 148,536 comments (+2 new)."
@@ -215,9 +219,9 @@
     }
   ],
   "last_shares": {
-    "Support": 11.137,
-    "Oppose": 88.401,
-    "none": 0.304,
+    "Support": 11.136,
+    "Oppose": 88.393,
+    "none": 0.312,
     "other": 0.158
   }
 }
